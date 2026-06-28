@@ -1,0 +1,36 @@
+{
+  "ollama": {
+    "host": "http://localhost:11434",
+    "model": "qwen3.5:4b",
+    "temperature": 0.1
+  },
+  "mail": {
+    "account": "iCloud",
+    "mailbox": "INBOX",
+    "limit": 10,
+    "unread_only": false
+  },
+  "rules": {
+    "Important": {
+      "action": "keep",
+      "flag": false
+    },
+    "Newsletter/Promotion": {
+      "action": "archive",
+      "mark_as_read": true
+    },
+    "Receipt/Transaction": {
+      "action": "keep",
+      "mark_as_read": false
+    },
+    "Spam/Junk": {
+      "action": "junk",
+      "mark_as_read": true
+    },
+    "Update/Notification": {
+      "action": "archive",
+      "mark_as_read": true
+    }
+  },
+  "dry_run": true
+}
